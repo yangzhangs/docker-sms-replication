@@ -7,8 +7,8 @@
 | Non-archival records removed by automatic filtering | 652 |
 | Preliminary screening records | 3,727 |
 | Records excluded after dual screening | 3,592 |
-| Records retained | 135 |
-| Studies after de-duplication | 89 (46 duplicate versions removed) |
+| Eligible records before study-level consolidation | 135 |
+| Unique primary studies after consolidation | 89 (46 duplicate versions removed) |
 | Studies added by snowballing | 3 |
 | Final primary studies | 92 |
 
