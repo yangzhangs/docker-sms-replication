@@ -69,14 +69,14 @@ Total countries: 18
 | MSR | 7 |
 | ICSME | 5 |
 | FSE | 5 |
-| ICSE | 5 |
+| ICSE | 6 |
 | SANER | 5 |
 | IEEE Access | 4 |
 | COMPSAC | 4 |
 | SCAM | 3 |
 | TSE | 3 |
 | TOSEM | 2 |
-| ASE | 2 |
+| ASE | 3 |
 
 ## CORE rank
 
