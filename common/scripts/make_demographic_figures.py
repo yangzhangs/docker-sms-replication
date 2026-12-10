@@ -41,6 +41,8 @@ for r in rows: vt[r['venue_type']] = vt.get(r['venue_type'], 0) + 1
 ven = {}
 for r in rows:
     c = canon(r['venue_name'])
+    if c == 'ASE' and r['venue_type'] == 'journal':
+        c = 'ASE Journal'
     ven[c] = ven.get(c, 0) + 1
 TOP = [(k, ven[k]) for k in ['ESE', 'MSR', 'ICSME', 'FSE', 'ICSE', 'SANER',
                              'IEEE Access', 'COMPSAC', 'TSE', 'SCAM', 'TOSEM', 'ASE']]

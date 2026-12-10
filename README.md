@@ -62,8 +62,9 @@ PDF payloads are not distributed.
   re-screening, plus 3 from snowballing.
 - Screening: 4,382 records identified; 3 identical exports merged; 652 non-archival
   records removed by the automatic bibliographic filter; **3,727 records**
-  independently dual-labeled; 135 retained records; 89 studies after de-duplication;
-  3 snowballing additions; **92 final studies**.
+  independently dual-labeled; 135 records retained before de-duplication; 46 duplicate
+  versions removed; 89 studies after de-duplication; 3 snowballing additions;
+  **92 final studies**.
 - Reporting: 50 replication packages, 24 datasets, 38 tools from 36 studies,
   10 taxonomies, 25 challenge/limitation subcategories.
 - Screening Kappa: 0.872 (multi-class) and 0.707 (binary) over N = 3,727.
@@ -86,7 +87,9 @@ not distributed, and no local-file metadata is included.
 
 `common/screening/` contains:
 
-- `screening_flow.csv` and `exclusion_reasons.csv`: selection counts.
+- `screening_flow.csv` and `exclusion_reasons.csv`: selection counts. The 35
+  venue-type exclusions are failures of inclusion criterion 4 (not a journal or
+  conference publication), not exclusion criterion 7.
 - `screening_worksheet.csv`: dual-coded preliminary-screening records.
 - `increment_screening_coded.csv`, `snowballing_candidates_coded.csv`: dual-coded
   update-search and snowballing candidates.

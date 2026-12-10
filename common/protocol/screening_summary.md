@@ -8,7 +8,7 @@
 | Preliminary screening records | 3,727 |
 | Records excluded after dual screening | 3,592 |
 | Records retained | 135 |
-| Studies after de-duplication | 89 |
+| Studies after de-duplication | 89 (46 duplicate versions removed) |
 | Studies added by snowballing | 3 |
 | Final primary studies | 92 |
 

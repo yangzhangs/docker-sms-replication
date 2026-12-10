@@ -1,4 +1,4 @@
-# Extraction and coding manual
+﻿# Extraction and coding manual
 
 This manual defines the codes used for all 92 primary studies. Metadata fields were
 reconstructed from the published tables; RQ3 evidence was coded with the same rules.
@@ -67,7 +67,7 @@ working link remains a declaration, but its link status is recorded as `broken-l
 
 | Category | Code | Definition |
 |---|---|---|
-| C1 | C1a | Complex repair and refactoring automation: multi-step, semantics-aware repair is missing. |
+| C1 | C1a | Broad automation and tooling needs: broad demand for more automation and tooling across Docker tasks. |
 | C1 | C1b | Multi-objective optimization and trade-off support, for example size, security, and maintainability. |
 | C1 | C1c | Developer-workflow integration, including IDE or CI feedback and actionability. |
 | C1 | C1d | Predictive analysis for build outcomes, duration, or vulnerability propagation. |
