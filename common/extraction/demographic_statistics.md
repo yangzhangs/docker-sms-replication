@@ -83,7 +83,7 @@ Total countries: 18
 | CORE | Studies |
 |---|---:|
 | A* | 29 |
-| A | 27 |
+| A | 26 |
 | not-ranked | 17 |
-| B | 15 |
+| B | 16 |
 | C | 4 |

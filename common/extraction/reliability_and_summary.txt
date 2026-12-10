@@ -30,9 +30,11 @@ Security                      5      1     20          5
 Evolution                     9      3      5          0
 Adoption                      6      2      8          0
 
-Contribution types (final flags, including broken links):
-rep_package 48; dataset 20; approach 55; tool 27; insight 67; taxonomy 10;
-dataset (broken-link) 4; rep_package (broken-link) 2; tool (broken-link) 9.
+Contribution types (final flags, including declared-but-not-verified artifacts):
+rep_package 50 (48 provided + 2 declared but not verified);
+dataset 24 (20 provided + 4 declared but not verified);
+approach 55; tool 36 (27 provided + 9 declared but not verified);
+taxonomy 10; insight 67.
 
 Challenge subcategories:
 C1a 67; C1b 6; C1c 3; C1d 3; C1e 4; C2a 1; C2b 3; C2c 14;
@@ -66,7 +68,7 @@ The label-level Kappa values are in `kappa_by_dimension.csv` and
 
 Coding note
 -----------
-The independent second pass coded all 55 retained studies. Two Zotero attachments
+The independent second pass coded all 92 primary studies. Two Zotero attachments
 were verified and corrected before coding: P52 (the correct binnacle paper) and
 P54 (the correct change-pattern paper). No final labels were copied into coder
 A/B fields.
