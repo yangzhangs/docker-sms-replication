@@ -67,7 +67,7 @@ working link remains a declaration, but its link status is recorded as `broken-l
 
 | Category | Code | Definition |
 |---|---|---|
-| C1 | C1a | Broad automation and tooling needs: broad demand for more automation and tooling across Docker tasks. |
+| C1 | C1a | Broad demand for more automation and integrated tooling across Docker tasks; an umbrella category, with C1b-C1e capturing specific needs. |
 | C1 | C1b | Multi-objective optimization and trade-off support, for example size, security, and maintainability. |
 | C1 | C1c | Developer-workflow integration, including IDE or CI feedback and actionability. |
 | C1 | C1d | Predictive analysis for build outcomes, duration, or vulnerability propagation. |
