@@ -1,0 +1,93 @@
+﻿P,venue_name,venue_type,core_edition,core_rank
+P2,2020 IEEE International Conference on Software Maintenance and Evolution (ICSME),conference,CORE2023,A
+P3,Software: Practice and Experience,journal,CORE2020,A
+P4,Empirical Software Engineering,journal,CORE2020,A*
+P6,Empirical Software Engineering,journal,CORE2020,A*
+P8,2017 IEEE/ACM 14th International Conference on Mining Software Repositories (MSR,conference,CORE2023,A
+P9,IEEE Access,journal,CORE2020,B
+P10,2024 IEEE International Conference on Source Code Analysis and Manipulation (SCA,conference,CORE2023,C
+P12,Empirical Software Engineering,journal,CORE2020,A*
+P16,IEICE Transactions on Information and Systems,journal,CORE2020,C
+P17,2023 IEEE/ACM International Conference on Software and System Processes (ICSSP),conference,CORE2023,A
+P19,Proceedings of the 14th ACM / IEEE International Symposium on Empirical Software,conference,CORE2023,A
+P20,IEEE Access,journal,CORE2020,B
+P21,ACM Joint European Software Engineering Conference and Symposium on the Foundati,conference,CORE2023,A*
+P25,2025 IEEE 36th International Symposium on Software Reliability Engineering (ISSR,conference,CORE2023,A
+P26,IEEE Access,journal,CORE2020,B
+P29,2023 IEEE International Conference on Software Maintenance and Evolution (ICSME),conference,CORE2023,A
+P30,2020 27th Asia-Pacific Software Engineering Conference (APSEC),conference,CORE2023,B
+P31,2025 IEEE/ACM 47th International Conference on Software Engineering (ICSE),conference,CORE2023,A*
+P33,IEEE Transactions on Software Engineering,journal,CORE2020,A*
+P36,2019 IEEE/ACM 41st International Conference on Software Engineering (ICSE),conference,CORE2023,A*
+P38,2025 IEEE/ACM 22nd International Conference on Software and Systems Reuse (ICSR),conference,CORE2023,B
+P39,ICIC 2024 (LNCS 14874),conference,CORE2023,not-ranked
+P40,ISSTA 2025 (PACMSE),conference,CORE2023,A
+P41,ACM Transactions on Software Engineering and Methodology,journal,CORE2020,A*
+P42,Proceedings of the 21st International Conference on Mining Software Repositories,conference,CORE2023,A
+P43,Proceedings of the IEEE/ACM 46th International Conference on Software Engineerin,conference,CORE2023,A*
+P44,"Software Technologies: Applications and Foundations (STAF), Springer LNCS",conference,CORE2023,not-ranked
+P45,12th Asia-Pacific Symposium on Internetware,conference,CORE2023,not-ranked
+P46,Empirical Software Engineering,journal,CORE2020,A*
+P47,2019 IEEE International Conference on Software Maintenance and Evolution (ICSME),conference,CORE2023,A
+P50,IEEE International Conference on Cluster Computing (CLUSTER),conference,CORE2023,A
+P51,ICSOC 2020 (LNCS 12571),conference,CORE2023,A
+P52,Proceedings of the ACM/IEEE 42nd International Conference on Software Engineerin,conference,CORE2023,A*
+P54,Empirical Software Engineering,journal,CORE2020,A*
+P56,Proceedings of the 30th ACM Joint European Software Engineering Conference and S,conference,CORE2023,A*
+P57,"2023 IEEE 47th Annual Computers, Software, and Applications Conference (COMPSAC)",conference,CORE2023,B
+P58,Proceedings of the 21st International Conference on Mining Software Repositories,conference,CORE2023,A
+P60,"IEEE International Conference on Software Analysis, Evolution and Reengineering ",conference,CORE2023,A
+P61,Science of Computer Programming,journal,CORE2020,B
+P62,ACM Joint European Software Engineering Conference and Symposium on the Foundati,conference,CORE2023,A*
+P63,Empirical Software Engineering,journal,CORE2020,A*
+P66,2025 IEEE/ACM 22nd International Conference on Mining Software Repositories (MSR,conference,CORE2023,A
+P68,IEEE/ACM International Conference on Mining Software Repositories (MSR),conference,CORE2023,A
+P70,IEEE Transactions on Software Engineering,journal,CORE2020,A*
+P73,IEEE International Conference on Software Maintenance and Evolution (ICSME),conference,CORE2023,A
+P75,Journal of Computer Science and Technology,journal,CORE2020,B
+P76,IEEE/ACM International Conference on Software Engineering (ICSE),conference,CORE2023,A*
+P78,2023 IEEE 23rd International Working Conference on Source Code Analysis and Mani,conference,CORE2023,C
+P79,Empirical Software Engineering,journal,CORE2020,A*
+P81,FSE 2025 (PACMSE),conference,CORE2023,A*
+P83,Proceedings of the 37th IEEE/ACM International Conference on Automated Software ,conference,CORE2023,A*
+P85,ICPADS 2020,conference,CORE2023,B
+P88,Software and Systems Modeling,journal,CORE2020,B
+P91,"2022 IEEE International Conference on Software Analysis, Evolution and Reenginee",conference,CORE2023,A
+P92,ACM Transactions on Software Engineering and Methodology,journal,CORE2020,A*
+P80,EASE '25: Proceedings of the 29th International Conference on Evaluation and Ass,conference,CORE2023,A
+P15,ICSE 2026,conference,CORE2023,A*
+P48,ECSA 2025 (LNCS 15982),conference,CORE2023,A
+P27,ICT4SD 2025 (LNCS 1651),conference,CORE2023,not-ranked
+P22,"2025 8th International Conference on Networking, Intelligent Systems & Security ",conference,CORE2023,not-ranked
+P84,IEEE Transactions on Software Engineering,journal,CORE2020,A*
+P74,2025 IEEE International Conference on E-Business Engineering (ICEBE),conference,CORE2023,not-ranked
+P7,"2026 23rd International Conference on Electrical Engineering/Electronics, Comput",conference,CORE2023,not-ranked
+P71,2025 Global Conference on Information Technology and Communication Networks (GIT,conference,CORE2023,not-ranked
+P55,2026 12th International Conference on Big Data and Information Analytics (BigDIA,conference,CORE2023,not-ranked
+P49,2026 IEEE International Conference on Joint Cloud Computing (JCC),conference,CORE2023,not-ranked
+P64,IEEE Access,journal,CORE2020,B
+P23,2026 IEEE Symposium on Security and Privacy (SP),conference,CORE2023,A*
+P87,2025 40th IEEE/ACM International Conference on Automated Software Engineering (A,conference,CORE2023,A*
+P1,Proceedings of the 17th International Conference on Mining Software Repositories,conference,CORE2023,A
+P11,Proceedings of the 17th International Conference on Mining Software Repositories,conference,CORE2023,A
+P37,Proceedings of the IEEE/ACM 42nd International Conference on Software Engineering Workshops,conference,CORE2023,A*
+P53,Proceedings of the 3rd ACM Conference on Reproducibility and Replicability,conference,CORE2023,not-ranked
+P77,Proceedings of the 43rd International Conference on Software Engineering: New Id,conference,CORE2023,A*
+P69,Proceedings of the 33rd ACM/IEEE International Conference on Automated Software ,conference,CORE2023,A*
+P86,Proceedings of the 2023 International Conference on Intelligent Computing and It,conference,CORE2023,not-ranked
+P59,SANER 2019,conference,CORE2023,A
+P65,"2022 IEEE International Conference on Software Analysis, Evolution and Reenginee",conference,CORE2023,A
+P82,2021 IEEE 15th International Workshop on Software Clones (IWSC),conference,CORE2023,not-ranked
+P89,2023 IEEE International Conference on Service-Oriented System Engineering (SOSE),conference,CORE2023,not-ranked
+P5,"2022 IEEE International Conference on Software Analysis, Evolution and Reenginee",conference,CORE2023,A
+P13,2018 IEEE 42nd Annual Computer Software and Applications Conference (COMPSAC),conference,CORE2023,B
+P14,2022 IEEE International Conference on Software Maintenance and Evolution (ICSME),conference,CORE2023,A
+P24,2024 IEEE International Conference on Source Code Analysis and Manipulation (SCA,conference,CORE2023,C
+P32,2019 IEEE 43rd Annual Computer Software and Applications Conference (COMPSAC),conference,CORE2023,B
+P34,2017 IEEE International Conference on Cloud Engineering (IC2E),conference,CORE2023,B
+P35,"2021 IEEE 45th Annual Computers, Software, and Applications Conference (COMPSAC)",conference,CORE2023,B
+P90,"2018 IEEE 16th Intl Conf on Dependable, Autonomic and Secure Computing, 16th Int",conference,CORE2023,not-ranked
+P28,SoftwareX,journal,CORE2020,not-ranked
+P18,FSE 2026 (PACMSE),conference,CORE2023,A*
+P67,Applied Sciences,journal,CORE2020,not-ranked
+P72,Automated Software Engineering,journal,CORE2020,B

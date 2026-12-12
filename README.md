@@ -113,6 +113,7 @@ Other files:
 - `coding_manual.md`: category and subcategory definitions.
 - `data_dictionary.md`: field-level data dictionary.
 - `study_ledger.csv`: demographic and bibliographic ledger.
+- `core_venue_mapping.csv`: per-paper venue name, venue type, CORE edition, and CORE rank.
 - `demographic_statistics.md`: demographic statistics used in the paper.
 - `reliability_and_summary.txt`: reliability and coded distributions.
 - `kappa_by_dimension.csv`, `kappa_by_label.csv`: label-level reliability results.
