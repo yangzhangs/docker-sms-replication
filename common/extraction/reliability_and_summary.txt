@@ -54,8 +54,10 @@ for these rows in the extraction master).
 
 Notes
 - Kappa values are computed from the independent coder A/B labels for all 92
-  studies. Contribution flags use the final post-audit values in
-  RQ2/data/table_iv_contributions.csv.
+  studies. Each dimension-level Kappa pools the one-vs-rest judgments of all
+  labels in that dimension; the reported average is the unweighted mean of the
+  five dimension-level values. Contribution flags use the final post-audit
+  values in RQ2/data/table_iv_contributions.csv.
 - The reliability figures cover the coded dimensions used in RQ1-RQ3.
 
 Data coverage note
