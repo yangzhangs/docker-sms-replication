@@ -4,7 +4,7 @@
 |---|---:|
 | Records identified in five libraries | 4,382 |
 | Identical exports merged | 3 |
-| Non-archival records removed by automatic filtering | 652 |
+| Records excluded by preliminary bibliographic screening | 652 |
 | Preliminary screening records | 3,727 |
 | Records excluded after dual screening | 3,592 |
 | Eligible records before study-level consolidation | 135 |

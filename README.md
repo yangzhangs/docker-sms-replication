@@ -60,8 +60,7 @@ PDF payloads are not distributed.
 
 - Corpus: **92 studies**; 89 from the five-library searches and short-paper
   re-screening, plus 3 from snowballing.
-- Screening: 4,382 records identified; 3 identical exports merged; 652 non-archival
-  records removed by the automatic bibliographic filter; **3,727 records**
+- Screening: 4,382 records identified; 3 identical exports merged; 652 records excluded by the preliminary bibliographic screening; **3,727 records**
   independently dual-labeled; 135 records retained before de-duplication; 46 duplicate
   versions removed; 89 studies after de-duplication; 3 snowballing additions;
   **92 final studies**.
